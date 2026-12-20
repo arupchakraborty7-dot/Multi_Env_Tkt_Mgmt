@@ -11,8 +11,6 @@ frontend/          React app, Dockerfile and nginx.conf
 docker-compose.yml
 Screenshots/        Deployment and test evidence
 ```
-
-## Project Structure
 ## Project Structure
 
 ```text
@@ -53,7 +51,7 @@ Tested on Windows with Docker Desktop 4.77.0, Docker Engine 29.5.3 and Compose 5
 Clone your submitted repository and enter its folder.
 
 ```bash
-git clone https://github.com/arupchakraborty7-dot/Multi_Env_Tkt_Mgmt.git
+git clone https://github.com/arupchakraborty7-dot/Multi_Env_Tkt_Mgmt.git multienv-deployment-Aishani
 cd multienv-deployment-Aishani
 ```
 
