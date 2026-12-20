@@ -13,6 +13,9 @@ Screenshots/        Deployment and test evidence
 ```
 
 ## Project Structure
+## Project Structure
+
+```text
 multienv-deployment-Aishani/
 ├── docker-compose.yml
 ├── backend/
@@ -20,20 +23,24 @@ multienv-deployment-Aishani/
 │   │   ├── app.py
 │   │   ├── requirements.txt
 │   │   ├── Dockerfile
-│   │   └── .env
+│   │   ├── .env
+│   │   └── templates/
 │   └── prod/
 │       ├── app.py
 │       ├── requirements.txt
 │       ├── Dockerfile
-│       └── .env
-└── frontend/
-    ├── app.py
-    ├── requirements.txt
-    ├── Dockerfile
-    ├── .env
-	├── nginx.conf
-	└──	package.json
-
+│       ├── .env
+│       └── templates/
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   ├── Dockerfile
+│   ├── nginx.conf
+│   └── package.json
+├── Screenshots/
+├── LICENSE
+└── README.md
+```
 ## Prerequisites
 
 - Docker Desktop with Docker Compose and the Linux engine running
